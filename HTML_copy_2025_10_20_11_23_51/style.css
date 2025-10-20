@@ -1,0 +1,83 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background:#9D69FA;
+  text-align:center;
+  font-family: "BBH Sans Hegarty", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+/*   font-family: "Noto Sans TC", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal; */
+
+}
+
+h1{
+  text-align:center;
+  margin-top:100px;
+  margin-bottom:100px;
+  
+/*  all sides have 100px  */
+  margin:100px;
+/* top and bottom ,left and right  */
+  margin:100px,0px;
+/*  top,right,bottom,left  */
+  margin:100px 200px 20px 200px;
+  
+  font-size:60px;
+  color:#FDFCFD;
+  font-weight:normal;
+  font-style:italic;
+  background:#673AB7;
+  padding:30px;
+  
+  
+}
+
+h1.copyheader {
+  color:blue;
+  font-style:normal;
+  background:gold;
+  
+  
+}
+
+h2{
+  text-align:center;
+  margin:20px 400px 20px 400px;
+  color:white;
+  font-style:italic;
+  background:#673AB7;
+  padding:10px;
+  
+}
+
+ul,ol{
+  padding:0;
+  margin:0;
+  list-style:none;
+  color:white;
+}
+
+a{
+  text-decoration:none;
+  background:tomato;
+  color:white;
+  width:150px;
+  hight:100px;
+  text-align:center;
+  border-radius:30px;
+  padding:10px;
+  display:inline-block;
+  margin:30px;
+    transition:all 0.5s;
+  font-family: "Noto Sans TC", sans-serif;
+}
+
+a:hover {
+  background:black;
+  color:white;
+  transform:rotate(-15deg);
+  
+}
